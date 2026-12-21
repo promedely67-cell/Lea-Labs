@@ -1,0 +1,6 @@
+{
+  "name": "Asklea",
+  "description": "An intelligent conversational AI assistant with streaming replies, photo analysis, and specialized modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
